@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "VisionAcademy": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

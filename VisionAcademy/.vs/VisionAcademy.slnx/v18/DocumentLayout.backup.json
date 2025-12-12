@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\VisionAcademy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0754ECE-8186-91BD-503C-4EF5CC0AF6A9}|VisionAcademy\\VisionAcademy.csproj|c:\\users\\asus\\source\\repos\\visionacademy\\visionacademy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0754ECE-8186-91BD-503C-4EF5CC0AF6A9}|VisionAcademy\\VisionAcademy.csproj|solutionrelative:visionacademy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\VisionAcademy\\VisionAcademy\\Program.cs",
+              "RelativeDocumentMoniker": "VisionAcademy\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\VisionAcademy\\VisionAcademy\\Program.cs",
+              "RelativeToolTip": "VisionAcademy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:47:09.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 955,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
